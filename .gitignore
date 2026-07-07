@@ -1,0 +1,12 @@
+# Ignore the virtual environment folder
+.venv/
+
+# Ignore the extra python files in the main folder
+/app.py
+/live.py
+
+# Ignore the text file
+/homework
+
+# If there are any other loose files in the main folder, ignore them too
+*.txt
