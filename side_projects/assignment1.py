@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.title("MCO-004 a Message Collector")
-st.write("Welcome to ICO-004, enter the required information below, and then click the 'Send' button")
+st.write("Welcome to MCO-004, enter the required information below, and then click the 'Send' button")
 
 user_name= st.text_input("Enter Your Name",placeholder="Your Name")
 user_message=st.text_input("Enter your Message",placeholder="Message")
