@@ -1,6 +1,6 @@
 # Ignore the virtual environment folder
 .venv/
-
+.env
 # Ignore the extra python files in the main folder
 /app.py
 /live.py
