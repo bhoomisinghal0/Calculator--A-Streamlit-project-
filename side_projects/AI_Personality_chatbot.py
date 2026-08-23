@@ -24,10 +24,8 @@ for chat in st.session_state["message"]:
 
 client=genai.Client(api_key=os.getenv("API_KEY"))
 st.markdown("MULTIVERSE OF CHATBOTS 🤖")
-
-You_Tell="anyone you ask to be"
 #adding sidebar
-personality= st.sidebar.selectbox("Who do you want to talk too?",["God","A friend","A stress reliever",You_Tell,"PM Narendra Modi","A Pokemon","A cat","Loving person","Someone to mess with me"])
+personality= st.sidebar.selectbox("Who do you want to talk too?",["God","A Professional Hacker","A stress reliever","A mafia Boss","PM Narendra Modi","A Pokemon","A cat","Loving person",""])
 
 #temperature setter
 mode=st.sidebar.slider("Set personality diver",min_value=1,max_value=10,value=5)
